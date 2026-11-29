@@ -142,6 +142,7 @@ Before you build anything, these are the tools that change how a founder researc
 - [Pydantic AI](https://pydantic.dev/docs/ai/overview/) - Type-safe Python agents with structured, validated outputs.
 - [DSPy](https://dspy.ai/) - Programming rather than prompting, with optimizers that tune prompts against your metric.
 - [Ollama](https://ollama.com/) - Run open models locally, which is the cheapest way to iterate and the simplest answer to "does our data leave the building?"
+- [Agent Barn](https://agentbarn.dev) - Open-source (Apache-2.0) control plane for AI agents: your team talks to them in Slack, Teams, Telegram, Discord or email, and every conversation, tool call and cost is recorded. Self-hosted on your own Kubernetes with Helm.
 
 ### Evaluation and Observability
 
