@@ -329,6 +329,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Asana](https://asana.com/) - Track your team's work and manage projects.
 - [Jira](https://www.atlassian.com/software/jira) - Issue tracking and agile planning at larger scale.
 - [Trello](https://trello.com/) - Create and manage kanban boards.
+- [Meetful](https://meetful.com/) - Browser video calls, Zoom/Google Meet/Teams AI notetaker, shared meeting workspaces, and MCP agents (1-3 months startup perks at [meetful.com/perks](https://meetful.com/perks)).
 - [Airtable](https://www.airtable.com/) - Flexible spreadsheets that behave like a database.
 - [Monday.com](https://monday.com/) - One platform for cross-functional teamwork.
 - [Todoist](https://www.todoist.com/) - A to-do list to organize work and life.
