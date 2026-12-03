@@ -117,6 +117,7 @@ Before you build anything, these are the tools that change how a founder researc
 - [Claude](https://claude.ai/) - Long-context assistant suited to product specs, coding help and founder workflows.
 - [Perplexity](https://www.perplexity.ai/) - AI search with citations, useful for market research and competitive intel.
 - [NotebookLM](https://notebooklm.google.com/) - Ground a model in your own documents to interrogate contracts, research and transcripts.
+- [Hermes Startup](https://hermesstartup.com/) - Free guided path that turns ten answers into three business ideas matched to you, with an optional US$10 build step.
 
 ### Models and Access
 
