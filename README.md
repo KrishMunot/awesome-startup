@@ -350,6 +350,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Wellfound](https://wellfound.com/) - Startup jobs and candidate sourcing, formerly AngelList Talent.
 - [Welcome to the Jungle](https://www.welcometothejungle.com/) - Curated job marketplace skewed toward startup roles, which absorbed Otta.
 - [Levels.fyi](https://www.levels.fyi/) - Compensation data for calibrating offers.
+- [Tivrin](https://tivrin.com/) - Direct-employer job search and hiring platform with stated-salary benchmarks, 36-city relocation parity calculator, and embeddable career widgets.
 - [The Holloway Guide to Equity Compensation](https://www.holloway.com/g/equity-compensation/preview) - Explain equity to candidates correctly, in detail.
 - [Who: The A Method for Hiring](https://www.amazon.com/Who-Method-Hiring-Geoff-Smart/dp/0345504194) - A structured interview process that reduces expensive mis-hires.
 
