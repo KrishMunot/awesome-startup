@@ -226,6 +226,7 @@ Founders consistently underinvest here. Evals are the AI equivalent of a test su
 - [Lucide](https://lucide.dev/) - Open-source icon set.
 - [Coolors](https://coolors.co/) - Fast palette generation.
 - [Refactoring UI](https://refactoringui.com/) - Practical visual design rules for developers without a designer.
+- [Kling AI](https://kling.ai/) - AI video and image generator with a hosted MCP server for turning product screenshots and prompts into launch videos and marketing assets; generation uses paid credits.
 
 ## Incorporation, Legal and Equity
 
