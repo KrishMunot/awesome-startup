@@ -339,6 +339,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Loom](https://www.loom.com/) - Async video updates, which replace a surprising number of meetings.
 - [Cal.com](https://cal.com/) - Open-source scheduling infrastructure you can embed or self-host.
 - [Logit.io](https://logit.io/) - Collaborative observability with no per-user limits.
+- [Dutify Cloud](https://dutify.cloud/) - Project management with list, board, table, calendar and Gantt views, sprints, a wiki and feedback boards in one plan.
 
 ## Hiring, Remote and People Ops
 
