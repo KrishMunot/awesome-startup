@@ -321,6 +321,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [SocialDog](https://social-dog.net/) - All-in-one X and Twitter marketing tool.
 - [Smartlook](https://www.smartlook.com/) - Understand how people interact with your site and improve conversion.
 - [QuickTwit](https://quicktwit.com/) - Find trends in topics.
+- [LoopVideo](https://loopvideo.app) - Free browser-based video loop maker: repeat a clip with no sign-up or watermark, with an optional AI seamless bridge for social and product clips.
 
 ## Task Management and Collaboration
 
