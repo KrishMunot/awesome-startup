@@ -248,6 +248,7 @@ Getting the paperwork right at the start is far cheaper than fixing it during di
 - [Revolut Business](https://www.revolut.com/business/) - Control payments, company cards and expenses from one app, useful for multi-currency operations.
 - [Stripe](https://stripe.com/) - Payments, billing and tax.
 - [Wise Business](https://wise.com/business/) - Low-cost cross-border payments and multi-currency accounts.
+- [IMBA Wallet](https://imbawallet.com/) - Crypto-funded virtual Visa/Mastercard cards (Apple Pay & Google Pay), 150+ country travel eSIMs, and an MIT Ed25519 API/MCP for programmable AI agent spend.
 - [Pilot](https://pilot.com/) - Outsourced bookkeeping, tax and CFO support.
 - [Puzzle](https://puzzle.io/) - Accounting that stays close to real time, so your burn number is current.
 - [Guide to SaaS Metrics by David Skok](https://www.forentrepreneurs.com/saas-metrics/) - The definitive treatment of CAC, LTV and the cash flow trough.
