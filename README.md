@@ -224,6 +224,7 @@ Founders consistently underinvest here. Evals are the AI equivalent of a test su
 - [Tailwind CSS](https://tailwindcss.com/) - Utility-first styling that keeps small teams visually consistent.
 - [Radix Primitives](https://www.radix-ui.com/primitives) - Unstyled, accessible component behavior.
 - [Lucide](https://lucide.dev/) - Open-source icon set.
+- [Mint](https://mint.gg/free-3d-models) - 8,500+ free CC0 3D GLB models and an AI 3D model generator for web graphics, product showcases, and Three.js apps.
 - [Coolors](https://coolors.co/) - Fast palette generation.
 - [Refactoring UI](https://refactoringui.com/) - Practical visual design rules for developers without a designer.
 
