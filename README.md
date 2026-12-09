@@ -142,7 +142,7 @@ Before you build anything, these are the tools that change how a founder researc
 - [Pydantic AI](https://pydantic.dev/docs/ai/overview/) - Type-safe Python agents with structured, validated outputs.
 - [DSPy](https://dspy.ai/) - Programming rather than prompting, with optimizers that tune prompts against your metric.
 - [Ollama](https://ollama.com/) - Run open models locally, which is the cheapest way to iterate and the simplest answer to "does our data leave the building?"
-- [Taskade](https://www.taskade.com/pricing) - Taskade Genesis turns one prompt into a hosted startup app; Taskade EVE runs agents and automations in the same workspace. New subscribers save 30% on the first year of a yearly plan with code CYBER through Dec 31, 2026.
+- [Taskade](https://www.taskade.com/pricing) - AI-native workspace where Taskade Genesis turns one prompt into a live, hosted app with AI agents and automations.
 
 ### Evaluation and Observability
 
