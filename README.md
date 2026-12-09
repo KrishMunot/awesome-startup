@@ -187,6 +187,7 @@ Founders consistently underinvest here. Evals are the AI equivalent of a test su
 
 - [Vercel](https://vercel.com/) - Frontend and full-stack hosting with preview deployments per pull request.
 - [Railway](https://railway.com/) - Deploy backends and databases without managing infrastructure.
+- [Floo](https://getfloo.com/) - Platform agents plug into to ship and run internal applications in production through an API, with hosting, Postgres, auth and scheduled jobs.
 - [Fly.io](https://fly.io/) - Run containers close to users in multiple regions.
 - [Render](https://render.com/) - Managed services, cron jobs and Postgres with a generous starting tier.
 - [Cloudflare](https://www.cloudflare.com/developer-platform/) - Workers, D1, R2 and queues, with egress pricing that matters at scale.
