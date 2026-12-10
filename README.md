@@ -348,6 +348,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Gusto](https://gusto.com/) - Payroll and benefits for US teams.
 - [Ashby](https://www.ashbyhq.com/) - Applicant tracking with analytics that show where your funnel leaks.
 - [Wellfound](https://wellfound.com/) - Startup jobs and candidate sourcing, formerly AngelList Talent.
+- [CareerBoom](https://careerboom.ai) - AI career agent that searches jobs, tailors ATS resumes and cover letters, and applies with your approval.
 - [Welcome to the Jungle](https://www.welcometothejungle.com/) - Curated job marketplace skewed toward startup roles, which absorbed Otta.
 - [Levels.fyi](https://www.levels.fyi/) - Compensation data for calibrating offers.
 - [The Holloway Guide to Equity Compensation](https://www.holloway.com/g/equity-compensation/preview) - Explain equity to candidates correctly, in detail.
