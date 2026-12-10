@@ -299,6 +299,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [How New User Acquisition Channels Drive Change](http://brianbalfour.com/essays/new-user-acquisition-channels) - Brian Balfour on channel timing and saturation.
 - [Four Fits for $100M+ Growth](https://brianbalfour.com/four-fits-growth-framework) - Why product-market fit alone does not produce growth.
 - [Elements of a Viral Launch Page](https://www.smashingmagazine.com/2011/09/elements-of-a-viral-launch-page/) - Old but the fundamentals of a landing page have not moved.
+- [How to Launch a Product](https://blazonagency.com/post/how-to-launch-a-product) - A step-by-step launch plan covering the pre-launch audience, launch day and the weeks after.
 - [Self-Service SaaS: A Beginner's Guide to Maximizing Growth](https://www.chargebee.com/resources/guides/self-service-saas-revenue-growth/) - A framework and real examples for managing self-service revenue.
 - [Neil Patel's marketing blog](https://neilpatel.com/blog/) - Successor home for the Kissmetrics marketing guides.
 - [Founding Sales](https://www.foundingsales.com/) - A free book on building the first sales motion when the founder is the salesperson.
