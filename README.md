@@ -281,6 +281,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [AngelList](https://www.angellist.com/) - Fundraising, syndicates, roll-ups and startup equity tooling. Distinct from Wellfound, which took over the jobs and talent side.
 - [OpenVC](https://www.openvc.app/) - Searchable, filterable database of investors and their theses.
 - [Signal by NFX](https://signal.nfx.com/) - Investor search with warm-intro paths.
+- [VCinfo](https://vcinfo.io) - Profiles, portfolios and co-investor links for venture capital firms, with what each firm states next to what its portfolio and rounds show.
 
 ## Accelerators
 
