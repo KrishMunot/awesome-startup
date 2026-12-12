@@ -303,6 +303,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Neil Patel's marketing blog](https://neilpatel.com/blog/) - Successor home for the Kissmetrics marketing guides.
 - [Founding Sales](https://www.foundingsales.com/) - A free book on building the first sales motion when the founder is the salesperson.
 - [Pricing Low-Touch SaaS](https://stripe.com/guides/atlas/saas-pricing) - Stripe's guide to the pricing decisions founders defer for too long.
+- [Budgeting for a short UGC ad](https://www.nolyn.ai/case-studies/ai-ugc-video-cost) - Compares nine tools using public plan prices and shows how to convert credits into cost per finished video.
 
 ## Marketing Tools
 
