@@ -142,6 +142,7 @@ Before you build anything, these are the tools that change how a founder researc
 - [Pydantic AI](https://pydantic.dev/docs/ai/overview/) - Type-safe Python agents with structured, validated outputs.
 - [DSPy](https://dspy.ai/) - Programming rather than prompting, with optimizers that tune prompts against your metric.
 - [Ollama](https://ollama.com/) - Run open models locally, which is the cheapest way to iterate and the simplest answer to "does our data leave the building?"
+- [Taskade](https://www.taskade.com/pricing) - AI-native workspace where Taskade Genesis turns one prompt into a live, hosted app with AI agents and automations.
 
 ### Evaluation and Observability
 
@@ -332,7 +333,6 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Airtable](https://www.airtable.com/) - Flexible spreadsheets that behave like a database.
 - [Monday.com](https://monday.com/) - One platform for cross-functional teamwork.
 - [Todoist](https://www.todoist.com/) - A to-do list to organize work and life.
-- [Taskade](https://www.taskade.com/) - Collaborative task lists and outlines.
 - [Slack](https://slack.com/) - Team chat and the integration surface most tools target.
 - [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/) - Workspace chat, videoconferencing, file storage and third-party integrations.
 - [Wire](https://wire.com/en/) - End-to-end encrypted collaboration.
