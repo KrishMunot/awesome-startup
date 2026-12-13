@@ -280,6 +280,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Sequoia's Writing a Business Plan](https://sequoiacap.com/article/writing-a-business-plan/) - The deck outline a great many decks are copied from.
 - [AngelList](https://www.angellist.com/) - Fundraising, syndicates, roll-ups and startup equity tooling. Distinct from Wellfound, which took over the jobs and talent side.
 - [OpenVC](https://www.openvc.app/) - Searchable, filterable database of investors and their theses.
+- [First Check Atlas](https://creditable.vc/first-check) - Trace pre-seed and seed rounds to their sources and check how investors accept pitches.
 - [Signal by NFX](https://signal.nfx.com/) - Investor search with warm-intro paths.
 
 ## Accelerators
