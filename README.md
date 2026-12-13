@@ -321,6 +321,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [SocialDog](https://social-dog.net/) - All-in-one X and Twitter marketing tool.
 - [Smartlook](https://www.smartlook.com/) - Understand how people interact with your site and improve conversion.
 - [QuickTwit](https://quicktwit.com/) - Find trends in topics.
+- [LaunchFilter](https://launchfilter.com/) - Audited database of 851 SaaS, AI, and startup directories (364 free no-badge verified) with DR, link type, and submission rules, plus a remote MCP server.
 
 ## Task Management and Collaboration
 
