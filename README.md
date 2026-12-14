@@ -239,6 +239,7 @@ Getting the paperwork right at the start is far cheaper than fixing it during di
 - [Y Combinator SAFE documents](https://www.ycombinator.com/documents) - The standard post-money SAFE templates, free to use.
 - [Cooley GO](https://www.cooleygo.com/) - Free document generators and plain-language explanations of startup legal mechanics.
 - [Docusign](https://www.docusign.com/) - Electronic signatures.
+- [US LLC Filings](https://usllcfilings.com/) - US LLC formation, Form 5472 filing and help opening a US bank account remotely for founders outside the US.
 
 ## Finance and Banking
 
