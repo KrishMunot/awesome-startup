@@ -352,6 +352,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Levels.fyi](https://www.levels.fyi/) - Compensation data for calibrating offers.
 - [The Holloway Guide to Equity Compensation](https://www.holloway.com/g/equity-compensation/preview) - Explain equity to candidates correctly, in detail.
 - [Who: The A Method for Hiring](https://www.amazon.com/Who-Method-Hiring-Geoff-Smart/dp/0345504194) - A structured interview process that reduces expensive mis-hires.
+- [Structured Interview Rubrics & Question Bank](https://github.com/infyva-ai/interview-rubrics) - Free, MIT-licensed interview questions and anchored 1 to 5 scoring rubrics for 35 roles.
 
 ## Leadership and People
 
