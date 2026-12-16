@@ -340,6 +340,8 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Cal.com](https://cal.com/) - Open-source scheduling infrastructure you can embed or self-host.
 - [Logit.io](https://logit.io/) - Collaborative observability with no per-user limits.
 
+- [Switchboard](https://useswitchboard.chat) - Bring every agent you use — like Claude, ChatGPT, GrokBot and Muse — to every messaging app — like Telegram, WhatsApp, iMessage and RCS.
+
 ## Hiring, Remote and People Ops
 
 - [Deel](https://www.deel.com/) - Hire employees and contractors internationally without opening entities.
