@@ -321,6 +321,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [SocialDog](https://social-dog.net/) - All-in-one X and Twitter marketing tool.
 - [Smartlook](https://www.smartlook.com/) - Understand how people interact with your site and improve conversion.
 - [QuickTwit](https://quicktwit.com/) - Find trends in topics.
+- [SearchBastion](https://searchbastion.com/en) - Technical SEO, AI/GEO readiness, and click-quality analytics (17+ free no-signup tools plus free beta dashboard for GSC, GA4, Clarity, and Cloudflare).
 
 ## Task Management and Collaboration
 
