@@ -319,6 +319,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Phantombuster](https://phantombuster.com/) - Automate social media data collection via scraping.
 - [SocialBlade](https://socialblade.com/) - Social media statistics and channel tracking.
 - [SocialDog](https://social-dog.net/) - All-in-one X and Twitter marketing tool.
+- [SpokesX](https://www.spokesx.com) - AI spokesperson and product video marketing workspace with reusable actors, review workflows, and eleven free no-login video planning calculators (paid workspace).
 - [Smartlook](https://www.smartlook.com/) - Understand how people interact with your site and improve conversion.
 - [QuickTwit](https://quicktwit.com/) - Find trends in topics.
 
