@@ -107,6 +107,8 @@ The timeless advice on this list still holds: talk to users, ship fast, watch yo
 
 ## AI for Founders
 
+- [LaunchFilter](https://launchfilter.com) - Searchable database of 400+ AI & SaaS launch directories with live DR, traffic, and AI-agent submission playbooks.
+
 The most consequential change to startup building since this list began. A small team can now ship what used to take a floor of engineers, but the same leverage is available to your competitors, so the durable advantages are distribution, proprietary data and taste.
 
 ### Working with AI Day to Day
