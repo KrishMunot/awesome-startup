@@ -394,6 +394,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Exploding Topics](https://explodingtopics.com/) - Spot demand trends before they are obvious.
 - [Google Trends](https://trends.google.com/trends/) - Free validation of search demand and seasonality.
 - [Statista](https://www.statista.com/) - Market size data for decks, with sources you should check.
+- [Verified Paid Micro-SaaS 2026 Dataset](https://github.com/WooodHead/verified-paid-micro-saas-2026) - Open MIT sample dataset & Python analyzer of verified solo-buildable paid micro-SaaS and Chrome extensions with live pricing tiers and traffic metrics.
 
 ## Notes
 
