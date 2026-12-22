@@ -117,6 +117,7 @@ Before you build anything, these are the tools that change how a founder researc
 - [Claude](https://claude.ai/) - Long-context assistant suited to product specs, coding help and founder workflows.
 - [Perplexity](https://www.perplexity.ai/) - AI search with citations, useful for market research and competitive intel.
 - [NotebookLM](https://notebooklm.google.com/) - Ground a model in your own documents to interrogate contracts, research and transcripts.
+- [PostEverywhere](https://posteverywhere.ai) - AI-powered social media scheduling and cross-posting platform for founders and teams across LinkedIn, X, Instagram, TikTok, YouTube, and Threads.
 
 ### Models and Access
 
