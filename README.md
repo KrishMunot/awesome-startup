@@ -161,6 +161,7 @@ Founders consistently underinvest here. Evals are the AI equivalent of a test su
 - [Replicate](https://replicate.com/) - Run and fine-tune open models behind a hosted API.
 - [Baseten](https://www.baseten.co/) - Production model serving with autoscaling.
 - [Fal](https://fal.ai/) - Fast inference for image, video and audio models.
+- [BetterToken](https://bettertoken.ai/en/) - Paid AI API gateway for text, image, and video models via OpenAI- and Anthropic-compatible endpoints.
 - [vLLM](https://docs.vllm.ai/en/latest/) - High-throughput open-source serving engine, the standard for self-hosting.
 - [pgvector](https://github.com/pgvector/pgvector) - Vector search inside Postgres. Try this before adding a dedicated vector database.
 - [Qdrant](https://qdrant.tech/) - Open-source vector database with hybrid search.
