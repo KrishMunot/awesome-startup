@@ -344,6 +344,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 
 - [Deel](https://www.deel.com/) - Hire employees and contractors internationally without opening entities.
 - [Remote](https://remote.com/) - Employer of record, payroll and benefits across many countries.
+- [Ledger Atlas](https://eorrates.com/) - Compare Employer of Record quotes for a first international hire, separating statutory payroll load, fees, FX spread, and refundable deposits.
 - [Rippling](https://www.rippling.com/) - HR, IT and finance in one system, including device provisioning.
 - [Gusto](https://gusto.com/) - Payroll and benefits for US teams.
 - [Ashby](https://www.ashbyhq.com/) - Applicant tracking with analytics that show where your funnel leaks.
