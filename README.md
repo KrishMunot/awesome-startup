@@ -321,6 +321,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [SocialDog](https://social-dog.net/) - All-in-one X and Twitter marketing tool.
 - [Smartlook](https://www.smartlook.com/) - Understand how people interact with your site and improve conversion.
 - [QuickTwit](https://quicktwit.com/) - Find trends in topics.
+- [aivd.ai](https://aivd.ai) - Multi-model AI video studio for product and marketing clips, pay-per-clip from $4.90 with no subscription.
 
 ## Task Management and Collaboration
 
