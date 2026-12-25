@@ -306,7 +306,6 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 
 ## Marketing Tools
 
-- [aivd.ai](https://aivd.ai) - Multi-model AI video studio for product and marketing clips, pay-per-clip from $4.90 with no subscription.
 - [Buffer](https://buffer.com/) - Social media scheduling and analytics.
 - [Hootsuite](https://www.hootsuite.com/) - Social media management.
 - [BuzzSumo](https://buzzsumo.com/) - Find the most shared content and the key influencers in a niche.
@@ -322,6 +321,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [SocialDog](https://social-dog.net/) - All-in-one X and Twitter marketing tool.
 - [Smartlook](https://www.smartlook.com/) - Understand how people interact with your site and improve conversion.
 - [QuickTwit](https://quicktwit.com/) - Find trends in topics.
+- [aivd.ai](https://aivd.ai) - Multi-model AI video studio for product and marketing clips, pay-per-clip from $4.90 with no subscription.
 
 ## Task Management and Collaboration
 
