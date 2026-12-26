@@ -308,6 +308,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 
 - [Buffer](https://buffer.com/) - Social media scheduling and analytics.
 - [Hootsuite](https://www.hootsuite.com/) - Social media management.
+- [Sofia](https://www.sofia-post.com/en) - Turn photos sent through WhatsApp into social posts and schedule them across networks.
 - [BuzzSumo](https://buzzsumo.com/) - Find the most shared content and the key influencers in a niche.
 - [Ahrefs](https://ahrefs.com/) - SEO, backlink and keyword research.
 - [Resend](https://resend.com/) - Transactional email built for developers.
