@@ -238,6 +238,7 @@ Getting the paperwork right at the start is far cheaper than fixing it during di
 - [Firstbase](https://www.firstbase.io/) - Company formation and compliance for founders outside the US.
 - [Y Combinator SAFE documents](https://www.ycombinator.com/documents) - The standard post-money SAFE templates, free to use.
 - [Cooley GO](https://www.cooleygo.com/) - Free document generators and plain-language explanations of startup legal mechanics.
+- [Orbid 2026 Cross-Border Legal Benchmark](https://orbidlegal.com/benchmark) - Free, no-login comparison of EOR caps, entity rules, breach clocks, severance, and arbitration fees across 8 markets, with JSON API (not legal advice).
 - [Docusign](https://www.docusign.com/) - Electronic signatures.
 
 ## Finance and Banking
