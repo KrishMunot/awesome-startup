@@ -336,6 +336,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Slack](https://slack.com/) - Team chat and the integration surface most tools target.
 - [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/) - Workspace chat, videoconferencing, file storage and third-party integrations.
 - [Wire](https://wire.com/en/) - End-to-end encrypted collaboration.
+- [Alook](https://alook.ai) - Open-source team and community chat ($0 per human seat) where teammates can also bring local Claude Code, Codex, or OpenCode agents into shared channels.
 - [Loom](https://www.loom.com/) - Async video updates, which replace a surprising number of meetings.
 - [Cal.com](https://cal.com/) - Open-source scheduling infrastructure you can embed or self-host.
 - [Logit.io](https://logit.io/) - Collaborative observability with no per-user limits.
