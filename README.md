@@ -346,6 +346,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Remote](https://remote.com/) - Employer of record, payroll and benefits across many countries.
 - [Rippling](https://www.rippling.com/) - HR, IT and finance in one system, including device provisioning.
 - [Gusto](https://gusto.com/) - Payroll and benefits for US teams.
+- [BestEOR.co](https://besteor.co/) - Independent comparison of 160 Employer of Record and global payroll providers with cited 2027 statutory employer cost calculators across 139 countries.
 - [Ashby](https://www.ashbyhq.com/) - Applicant tracking with analytics that show where your funnel leaks.
 - [Wellfound](https://wellfound.com/) - Startup jobs and candidate sourcing, formerly AngelList Talent.
 - [Welcome to the Jungle](https://www.welcometothejungle.com/) - Curated job marketplace skewed toward startup roles, which absorbed Otta.
