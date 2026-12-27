@@ -117,6 +117,7 @@ Before you build anything, these are the tools that change how a founder researc
 - [Claude](https://claude.ai/) - Long-context assistant suited to product specs, coding help and founder workflows.
 - [Perplexity](https://www.perplexity.ai/) - AI search with citations, useful for market research and competitive intel.
 - [NotebookLM](https://notebooklm.google.com/) - Ground a model in your own documents to interrogate contracts, research and transcripts.
+- [NeoUGC Free UGC & Ad Cost Tools](https://neougc.com/tools) - Free, no-login browser utilities for founders testing short-form ads: UGC unit-economics calculator, 9:16 TikTok/Reels/Shorts safe-zone preview, script duration calculator, SRT subtitle generator, and platform AI disclosure checker.
 
 ### Models and Access
 
