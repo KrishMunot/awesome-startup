@@ -195,6 +195,7 @@ Founders consistently underinvest here. Evals are the AI equivalent of a test su
 - [Clerk](https://clerk.com/) - Authentication and user management you do not have to build.
 - [Sentry](https://sentry.io/welcome/) - Error and performance monitoring.
 - [Datadog](https://www.datadoghq.com/) - Modern application monitoring and security.
+- [Upwatchly](https://upwatchly.com/) - Checks websites for missing content and downtime and publishes incident updates on a status page.
 - [Grafana Cloud](https://grafana.com/products/cloud/) - Dashboards, logs and traces with an open-source core.
 - [Doppler](https://www.doppler.com/) - Secrets management across environments.
 - [Depot](https://depot.dev/) - Faster container and CI builds, a cheap fix for slow feedback loops.
