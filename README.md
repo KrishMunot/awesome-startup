@@ -306,6 +306,8 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 
 ## Marketing Tools
 
+- [RankInPublic](https://rankinpublic.xyz/agents) - DR 55 startup launch directory & weekly tournament with free submissions, keyless Agent API (`POST /api/agent/submit`), and remote MCP server (`/api/mcp`).
+
 - [Buffer](https://buffer.com/) - Social media scheduling and analytics.
 - [Hootsuite](https://www.hootsuite.com/) - Social media management.
 - [BuzzSumo](https://buzzsumo.com/) - Find the most shared content and the key influencers in a niche.
