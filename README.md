@@ -247,6 +247,7 @@ Getting the paperwork right at the start is far cheaper than fixing it during di
 - [Ramp](https://ramp.com/) - Cards, bills, payments and approvals with automated expense controls.
 - [Revolut Business](https://www.revolut.com/business/) - Control payments, company cards and expenses from one app, useful for multi-currency operations.
 - [Stripe](https://stripe.com/) - Payments, billing and tax.
+- [ChargebackDesk](https://thechargebackdesk.com) - Stripe chargeback and dispute workflow: inspect disputes, gather evidence, and review responses.
 - [Wise Business](https://wise.com/business/) - Low-cost cross-border payments and multi-currency accounts.
 - [Pilot](https://pilot.com/) - Outsourced bookkeeping, tax and CFO support.
 - [Puzzle](https://puzzle.io/) - Accounting that stays close to real time, so your burn number is current.
