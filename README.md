@@ -321,6 +321,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [SocialDog](https://social-dog.net/) - All-in-one X and Twitter marketing tool.
 - [Smartlook](https://www.smartlook.com/) - Understand how people interact with your site and improve conversion.
 - [QuickTwit](https://quicktwit.com/) - Find trends in topics.
+- [Verpeak](https://verpeak.com/tools/ai-bots-checker) - Free no-login AI crawler and JSON-LD checkers plus AI search visibility tracking across 10 AI engines.
 
 ## Task Management and Collaboration
 
