@@ -394,6 +394,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Exploding Topics](https://explodingtopics.com/) - Spot demand trends before they are obvious.
 - [Google Trends](https://trends.google.com/trends/) - Free validation of search demand and seasonality.
 - [Statista](https://www.statista.com/) - Market size data for decks, with sources you should check.
+- [leadsets-skills](https://github.com/leadsets/leadsets-skills) - Open-source workflows for researching companies, building prospect lists and checking work emails.
 
 ## Notes
 
