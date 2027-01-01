@@ -261,6 +261,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Vanta](https://www.vanta.com/) - Automated SOC 2, ISO 27001 and HIPAA compliance monitoring.
 - [Drata](https://drata.com/) - Continuous compliance automation and audit readiness.
 - [Secureframe](https://secureframe.com/) - Compliance automation across common frameworks.
+- [Security Policy Template Library](https://kushalpuriri7.github.io/security-policy-templates/) - Free security policy templates in Markdown and Word, mapped to SOC 2 and ISO 27001.
 - [1Password](https://1password.com/business-security) - Credential management for teams.
 - [Snyk](https://snyk.io/) - Find and fix vulnerabilities in dependencies and containers.
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/) - The baseline web application risks to design against.
