@@ -321,6 +321,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [SocialDog](https://social-dog.net/) - All-in-one X and Twitter marketing tool.
 - [Smartlook](https://www.smartlook.com/) - Understand how people interact with your site and improve conversion.
 - [QuickTwit](https://quicktwit.com/) - Find trends in topics.
+- [A1 Lane](https://a1lane.ai) - Social media scheduling across 12 platforms plus 8 community connectors with post-publish delivery receipts and a hosted MCP server.
 
 ## Task Management and Collaboration
 
