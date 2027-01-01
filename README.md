@@ -214,6 +214,7 @@ Founders consistently underinvest here. Evals are the AI equivalent of a test su
 - [Feedbear](https://www.feedbear.com/) - Collect and prioritize feature requests to build your roadmap.
 - [16 Startup Metrics](https://a16z.com/16-startup-metrics/) - a16z's definitions of the numbers investors will ask about, and the ones founders commonly conflate.
 - [What Is Good Retention?](https://www.lennysnewsletter.com/p/what-is-good-retention-issue-29) - Benchmark retention curves by business model, so you know whether yours is a problem.
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## Design and Brand
 
