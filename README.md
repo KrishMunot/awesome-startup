@@ -321,6 +321,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [SocialDog](https://social-dog.net/) - All-in-one X and Twitter marketing tool.
 - [Smartlook](https://www.smartlook.com/) - Understand how people interact with your site and improve conversion.
 - [QuickTwit](https://quicktwit.com/) - Find trends in topics.
+- [SteamPageAudit](https://steampageaudit.com/tools/steam-wishlist-deletions) - Free calculator estimating Steam wishlist deletion rates for game founders, against a surveyed median of about 7.75% of adds.
 
 ## Task Management and Collaboration
 
