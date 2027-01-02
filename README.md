@@ -296,6 +296,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 ## Marketing, Sales and Metrics
 
 - [Startup Metrics for Pirates by Dave McClure](https://www.slideshare.net/dmc500hats/startup-metrics-for-pirates-long-version) - The AARRR framework: acquisition, activation, retention, referral, revenue.
+- [WhiteLabelSaaS](https://whitelabelsaas.io) - Directory comparing 90+ white-label SaaS platforms for agencies with wholesale pricing, 5-point leak audits, and a free reseller margin calculator
 - [How New User Acquisition Channels Drive Change](http://brianbalfour.com/essays/new-user-acquisition-channels) - Brian Balfour on channel timing and saturation.
 - [Four Fits for $100M+ Growth](https://brianbalfour.com/four-fits-growth-framework) - Why product-market fit alone does not produce growth.
 - [Elements of a Viral Launch Page](https://www.smashingmagazine.com/2011/09/elements-of-a-viral-launch-page/) - Old but the fundamentals of a landing page have not moved.
