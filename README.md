@@ -394,6 +394,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Exploding Topics](https://explodingtopics.com/) - Spot demand trends before they are obvious.
 - [Google Trends](https://trends.google.com/trends/) - Free validation of search demand and seasonality.
 - [Statista](https://www.statista.com/) - Market size data for decks, with sources you should check.
+- [SCOUT](https://scout.renlab.ai) - Stress-test SaaS pricing pages and landing copy with simulated North American buyer panels before launch; free tier included.
 
 ## Notes
 
